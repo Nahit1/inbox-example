@@ -1,0 +1,14 @@
+# Build ciktilari
+bin/
+obj/
+
+# IDE / kullaniciya ozel
+.idea/
+.vs/
+.vscode/
+*.user
+*.DotSettings.user
+*.suo
+
+# macOS
+.DS_Store
